@@ -1,0 +1,15 @@
+C:\Users\Clément\Desktop\openClassRooms\GestionProduits\bin\Debug\net8.0\GestionProduits.exe
+C:\Users\Clément\Desktop\openClassRooms\GestionProduits\bin\Debug\net8.0\GestionProduits.deps.json
+C:\Users\Clément\Desktop\openClassRooms\GestionProduits\bin\Debug\net8.0\GestionProduits.runtimeconfig.json
+C:\Users\Clément\Desktop\openClassRooms\GestionProduits\bin\Debug\net8.0\GestionProduits.dll
+C:\Users\Clément\Desktop\openClassRooms\GestionProduits\bin\Debug\net8.0\GestionProduits.pdb
+C:\Users\Clément\Desktop\openClassRooms\GestionProduits\obj\Debug\net8.0\GestionProduits.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Clément\Desktop\openClassRooms\GestionProduits\obj\Debug\net8.0\GestionProduits.AssemblyInfoInputs.cache
+C:\Users\Clément\Desktop\openClassRooms\GestionProduits\obj\Debug\net8.0\GestionProduits.AssemblyInfo.cs
+C:\Users\Clément\Desktop\openClassRooms\GestionProduits\obj\Debug\net8.0\GestionProduits.csproj.CoreCompileInputs.cache
+C:\Users\Clément\Desktop\openClassRooms\GestionProduits\obj\Debug\net8.0\GestionProduits.sourcelink.json
+C:\Users\Clément\Desktop\openClassRooms\GestionProduits\obj\Debug\net8.0\GestionProduits.dll
+C:\Users\Clément\Desktop\openClassRooms\GestionProduits\obj\Debug\net8.0\refint\GestionProduits.dll
+C:\Users\Clément\Desktop\openClassRooms\GestionProduits\obj\Debug\net8.0\GestionProduits.pdb
+C:\Users\Clément\Desktop\openClassRooms\GestionProduits\obj\Debug\net8.0\GestionProduits.genruntimeconfig.cache
+C:\Users\Clément\Desktop\openClassRooms\GestionProduits\obj\Debug\net8.0\ref\GestionProduits.dll
